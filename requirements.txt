@@ -1,0 +1,7 @@
+torch>=1.10.0
+numpy>=1.19.0
+matplotlib>=3.3.0
+jupyter
+# Note: unityagents needs to be installed separately or from the DRLND repository
+# pip install unityagents (if available) or follow Udacity setup instructions
+
